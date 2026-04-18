@@ -86,3 +86,4 @@
 /Users/ivannunezfrayre/Desktop/MAC/FACPYA/Gpo71/BACK/API_ESCUELA/obj/Debug/net9.0/API_ESCUELA.pdb
 /Users/ivannunezfrayre/Desktop/MAC/FACPYA/Gpo71/BACK/API_ESCUELA/obj/Debug/net9.0/API_ESCUELA.genruntimeconfig.cache
 /Users/ivannunezfrayre/Desktop/MAC/FACPYA/Gpo71/BACK/API_ESCUELA/obj/Debug/net9.0/ref/API_ESCUELA.dll
+/Users/ivannunezfrayre/Desktop/MAC/FACPYA/Gpo71/BACK/API_ESCUELA/obj/Debug/net9.0/API_ESCUELA.sourcelink.json

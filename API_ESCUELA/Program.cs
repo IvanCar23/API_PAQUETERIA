@@ -1,5 +1,9 @@
+using System.Globalization;
 using API_ESCUELA.Common;
 using Dapper;
+
+CultureInfo.DefaultThreadCurrentCulture = CultureInfo.InvariantCulture;
+CultureInfo.DefaultThreadCurrentUICulture = CultureInfo.InvariantCulture;
 
 SqlMapper.AddTypeHandler(new DateOnlyTypeHandler());
 
