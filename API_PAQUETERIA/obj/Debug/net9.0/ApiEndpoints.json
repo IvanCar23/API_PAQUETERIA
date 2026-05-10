@@ -1,0 +1,281 @@
+[
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.ClienteController",
+    "Method": "Actualizar",
+    "RelativePath": "api/Cliente/Actualizar/{idCliente}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCliente",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "API_PAQUETERIA.Features.Clientes.ActualizarClienteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.ClienteController",
+    "Method": "Crear",
+    "RelativePath": "api/Cliente/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "API_PAQUETERIA.Features.Clientes.CrearClienteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.ClienteController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Cliente/Eliminar/{idCliente}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCliente",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.ClienteController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/Cliente/ObtenerPorId/{idCliente}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCliente",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.ClienteController",
+    "Method": "ObtenerTodos",
+    "RelativePath": "api/Cliente/ObtenerTodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.NotificacionController",
+    "Method": "Crear",
+    "RelativePath": "api/Notificacion/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "API_PAQUETERIA.Features.Notificaciones.CrearNotificacionDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.NotificacionController",
+    "Method": "ObtenerPorPaquete",
+    "RelativePath": "api/Notificacion/ObtenerPorPaquete/{idPaquete}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPaquete",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.NotificacionController",
+    "Method": "ObtenerTodos",
+    "RelativePath": "api/Notificacion/ObtenerTodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.PaqueteController",
+    "Method": "Actualizar",
+    "RelativePath": "api/Paquete/Actualizar/{idPaquete}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPaquete",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "API_PAQUETERIA.Features.Paquetes.ActualizarPaqueteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.PaqueteController",
+    "Method": "Crear",
+    "RelativePath": "api/Paquete/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "API_PAQUETERIA.Features.Paquetes.CrearPaqueteDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.PaqueteController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Paquete/Eliminar/{idPaquete}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPaquete",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.PaqueteController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/Paquete/ObtenerPorId/{idPaquete}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idPaquete",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.PaqueteController",
+    "Method": "ObtenerTodos",
+    "RelativePath": "api/Paquete/ObtenerTodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.RepartidorController",
+    "Method": "Actualizar",
+    "RelativePath": "api/Repartidor/Actualizar/{idRepartidor}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRepartidor",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "API_PAQUETERIA.Features.Repartidores.ActualizarRepartidorDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.RepartidorController",
+    "Method": "Crear",
+    "RelativePath": "api/Repartidor/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "API_PAQUETERIA.Features.Repartidores.CrearRepartidorDTO",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.RepartidorController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Repartidor/Eliminar/{idRepartidor}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRepartidor",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.RepartidorController",
+    "Method": "ObtenerPorId",
+    "RelativePath": "api/Repartidor/ObtenerPorId/{idRepartidor}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idRepartidor",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "API_PAQUETERIA.Controllers.RepartidorController",
+    "Method": "ObtenerTodos",
+    "RelativePath": "api/Repartidor/ObtenerTodos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
